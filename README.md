@@ -59,3 +59,4 @@ TelegramBot::sendMessage("<b>Bold Text</b>", null, [
 ## 📄 License
 
 The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
+# laravel-telegram-bot
